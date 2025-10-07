@@ -1,0 +1,20 @@
+// API-SERVER/build.gradle
+plugins {
+    id 'java'
+    id 'org.springframework.boot' version '3.2.0' // 안정 버전 사용
+    id 'io.spring.dependency-management' version '1.1.7'
+}
+
+group = 'com.org'
+version = '0.0.1-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // API 서버는 단순 HTTP 요청을 처리하므로 일반 Web 스타터 사용
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-actuator'
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+}
